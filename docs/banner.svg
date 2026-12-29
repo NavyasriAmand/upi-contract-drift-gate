@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="UPI Contract Drift Gate">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3EEE5"/>
+      <stop offset="50%" stop-color="#E8F7FA"/>
+      <stop offset="100%" stop-color="#BFD8DB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="204" rx="12" fill="#FFFFFF" fill-opacity="0.84" stroke="#6FAEBA" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="64" y="62" width="10" height="136" rx="5" fill="#18424D"/>
+  <text x="96" y="108" font-family="Georgia, serif" font-size="40" font-weight="700" fill="#18424D">upi-contract-drift-gate</text>
+  <text x="96" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#2E5D68">REST API schema drift gate &amp; mobile client blast-radius analyzer for UPI releases</text>
+  <text x="96" y="186" font-family="ui-monospace, monospace" font-size="16" fill="#18424D">82.0% traffic at risk -&gt; 0.0% expand-contract  |  5 breaking caught  |  100.00% coverage</text>
+</svg>

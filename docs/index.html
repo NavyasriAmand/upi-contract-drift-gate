@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>upi-contract-drift-gate | UPI API Release Gate</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Payment Platform Release Governance</p>
+      <h1>upi-contract-drift-gate</h1>
+      <p class="lead">
+        Deterministic REST API schema drift gate and traffic-weighted mobile client
+        blast-radius analyzer for multi-platform UPI payment releases.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/NavyasriAmand/upi-contract-drift-gate">View Repository</a>
+        <a class="btn btn-secondary" href="https://github.com/NavyasriAmand/upi-contract-drift-gate/blob/main/docs/metrics.json">Verified Receipts JSON</a>
+      </div>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <div class="metric-label">Active Traffic at Risk</div>
+        <div class="metric-value">82.0% -&gt; 0.0%</div>
+        <div>Via expand-and-contract migration</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Breaking Drift Caught</div>
+        <div class="metric-value">5 breaking</div>
+        <div>Plus 1 SLA timeout warning</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">12-Release Escape Rate</div>
+        <div class="metric-value">33.3% -&gt; 0.0%</div>
+        <div>Zero breaking escapes under CI gate</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Verified Coverage</div>
+        <div class="metric-value">100.00%</div>
+        <div>12 property-named tests</div>
+      </div>
+    </div>
+    <section class="panel">
+      <h2>Verified Release Evidence</h2>
+      <img class="evidence" src="evidence/upi_drift_overview.png"
+           alt="UPI Contract Drift Evidence Chart" />
+    </section>
+    <section class="panel">
+      <h2>Architecture Pipeline</h2>
+      <img class="evidence" src="architecture.svg"
+           alt="UPI Contract Drift Gate Architecture" />
+    </section>
+    <section class="panel">
+      <h2>Reproduce Locally</h2>
+      <pre>make verify
+PYTHONPATH=src python3 -m upi_contract_drift_gate.cli --json --allow-faults</pre>
+    </section>
+    <footer>Built by Navyasri Amand &middot; Zero-dependency Python 3.11-3.13</footer>
+  </main>
+</body>
+</html>

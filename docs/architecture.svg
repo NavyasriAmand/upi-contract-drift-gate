@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" role="img" aria-label="UPI Contract Drift Gate Architecture">
+  <rect width="1100" height="280" rx="14" fill="#F3EEE5"/>
+  <rect x="36" y="56" width="210" height="168" rx="12" fill="#E8F7FA" stroke="#18424D" stroke-width="2"/>
+  <text x="141" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#18424D">1. Contract Specs</text>
+  <text x="141" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Baseline v2.4.0 vs RC</text>
+  <text x="141" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Request/Response Schemas</text>
+  <text x="141" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Idempotency &amp; Timeout SLA</text>
+
+  <line x1="246" y1="140" x2="298" y2="140" stroke="#18424D" stroke-width="2.5"/>
+  <polygon points="298,134 312,140 298,146" fill="#18424D"/>
+
+  <rect x="312" y="56" width="236" height="168" rx="12" fill="#FFFFFF" stroke="#18424D" stroke-width="2"/>
+  <text x="430" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#18424D">2. Drift Classifier</text>
+  <text x="430" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Required / Removed / Type</text>
+  <text x="430" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Strict Enum Expansion Gate</text>
+  <text x="430" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">BREAKING / WARN / SAFE</text>
+
+  <line x1="548" y1="140" x2="600" y2="140" stroke="#18424D" stroke-width="2.5"/>
+  <polygon points="600,134 614,140 600,146" fill="#18424D"/>
+
+  <rect x="614" y="56" width="210" height="168" rx="12" fill="#BFD8DB" stroke="#18424D" stroke-width="2"/>
+  <text x="719" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#18424D">3. Blast Radius</text>
+  <text x="719" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Android &amp; iOS Cohorts</text>
+  <text x="719" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">NPCI Webhook Consumers</text>
+  <text x="719" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#18424D">Traffic-Weighted Risk %</text>
+
+  <line x1="824" y1="140" x2="876" y2="140" stroke="#18424D" stroke-width="2.5"/>
+  <polygon points="876,134 890,140 876,146" fill="#18424D"/>
+
+  <rect x="890" y="56" width="174" height="168" rx="12" fill="#18424D"/>
+  <text x="977" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#E8F7FA">4. Release Gate</text>
+  <text x="977" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#E8F7FA">CLI exit 2 / 0</text>
+  <text x="977" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#E8F7FA">SQLite + SQL Views</text>
+  <text x="977" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#E8F7FA">Verified JSON Receipts</text>
+</svg>

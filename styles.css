@@ -1,0 +1,75 @@
+:root {
+  --ink: #18424D;
+  --muted: #2E5D68;
+  --accent: #6FAEBA;
+  --mist: #BFD8DB;
+  --ice: #E8F7FA;
+  --paper: #F3EEE5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgba(243, 238, 229, 0.76), rgba(232, 247, 250, 0.86)),
+    url("docs/bg-aquamarine-haze.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  line-height: 1.65;
+}
+main { max-width: 1020px; margin: 0 auto; padding: 48px 24px 72px; }
+header.hero {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(111, 174, 186, 0.35);
+  border-left: 6px solid var(--ink);
+  border-radius: 16px; padding: 36px 40px;
+  backdrop-filter: blur(8px); margin-bottom: 32px;
+}
+.eyebrow {
+  text-transform: uppercase; letter-spacing: 0.12em;
+  font-size: 0.78rem; font-weight: 700; color: var(--muted); margin: 0 0 8px;
+}
+h1 { font-family: Georgia, serif; font-size: 2.35rem; margin: 0 0 12px; }
+.lead { font-size: 1.08rem; color: var(--muted); margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 10px 18px; border-radius: 8px;
+  text-decoration: none; font-weight: 600; font-size: 0.92rem;
+}
+.btn-primary { background: var(--ink); color: #FFFFFF; }
+.btn-secondary { background: var(--mist); color: var(--ink); }
+.grid {
+  display: grid; gap: 16px; margin-bottom: 32px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+.card {
+  background: rgba(255, 255, 255, 0.90);
+  border: 1px solid rgba(111, 174, 186, 0.45);
+  border-radius: 12px; padding: 20px;
+}
+.metric-label {
+  font-size: 0.82rem; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--muted);
+}
+.metric-value {
+  font-family: Georgia, serif; font-size: 1.85rem;
+  font-weight: 700; color: var(--ink); margin: 4px 0;
+}
+section.panel {
+  background: rgba(255, 255, 255, 0.90);
+  border: 1px solid rgba(111, 174, 186, 0.25);
+  border-radius: 14px; padding: 28px 32px; margin-bottom: 28px;
+}
+h2 { font-family: Georgia, serif; font-size: 1.45rem; margin-top: 0; }
+img.evidence {
+  width: 100%; border-radius: 10px;
+  border: 1px solid rgba(111, 174, 186, 0.30);
+}
+pre {
+  background: #13333C; color: #E8F7FA; padding: 16px 20px;
+  border-radius: 10px; overflow-x: auto; font-size: 0.88rem;
+}
+footer { text-align: center; color: var(--muted); font-size: 0.86rem; }
