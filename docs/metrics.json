@@ -1,0 +1,20 @@
+{
+  "tests_total": 12,
+  "coverage_line_pct": 100.0,
+  "covered_statements": 133,
+  "total_statements": 133,
+  "endpoints_checked": 6,
+  "naive_http_200_pass_pct": 100.0,
+  "backward_compatible_endpoints_pct": 66.7,
+  "breaking_changes_count": 5,
+  "warning_changes_count": 1,
+  "traffic_at_risk_pct": 82.0,
+  "impacted_cohorts_count": 3,
+  "expand_contract_traffic_at_risk_pct": 0.0,
+  "expand_contract_safe_changes": 2,
+  "releases_evaluated": 12,
+  "ungated_breaking_escapes": 4,
+  "gated_breaking_escapes": 0,
+  "ungated_escape_rate_pct": 33.3,
+  "gated_escape_rate_pct": 0.0
+}
