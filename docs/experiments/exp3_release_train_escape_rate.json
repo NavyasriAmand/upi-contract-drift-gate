@@ -1,0 +1,82 @@
+{
+  "experiment": "exp3_release_train_escape_rate",
+  "releases_evaluated": 12,
+  "ungated_breaking_escapes": 4,
+  "gated_breaking_escapes": 0,
+  "ungated_escape_rate_pct": 33.3,
+  "gated_escape_rate_pct": 0.0,
+  "releases": [
+    {
+      "release": "rel-2026-01",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-02",
+      "breaking_count": 5,
+      "traffic_at_risk_pct": 82.0,
+      "blocked_by_gate": true
+    },
+    {
+      "release": "rel-2026-03",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-04",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-05",
+      "breaking_count": 5,
+      "traffic_at_risk_pct": 82.0,
+      "blocked_by_gate": true
+    },
+    {
+      "release": "rel-2026-06",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-07",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-08",
+      "breaking_count": 5,
+      "traffic_at_risk_pct": 82.0,
+      "blocked_by_gate": true
+    },
+    {
+      "release": "rel-2026-09",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-10",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    },
+    {
+      "release": "rel-2026-11",
+      "breaking_count": 5,
+      "traffic_at_risk_pct": 82.0,
+      "blocked_by_gate": true
+    },
+    {
+      "release": "rel-2026-12",
+      "breaking_count": 0,
+      "traffic_at_risk_pct": 0.0,
+      "blocked_by_gate": false
+    }
+  ]
+}

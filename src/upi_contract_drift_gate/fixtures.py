@@ -128,7 +128,7 @@ def build_upi_drifted_candidate() -> ApiContract:
     base = build_upi_baseline_contract()
     eps = dict(base.endpoints)
 
-    # 1. Collect: adds required device_fingerprint, changes amount_paise int->string, drops idempotency
+    # 1. Collect: adds required field, changes amount_paise type, drops idempotency
     eps["POST /v2/upi/collect"] = EndpointSpec(
         key="POST /v2/upi/collect",
         method="POST",

@@ -1,0 +1,53 @@
+{
+  "experiment": "exp2_expand_contract_blast_radius",
+  "unversioned_traffic_at_risk_pct": 82.0,
+  "unversioned_impacted_cohorts": 3,
+  "expand_contract_traffic_at_risk_pct": 0.0,
+  "expand_contract_safe_changes": 2,
+  "traffic_risk_reduction_pct": 82.0,
+  "cohort_breakdown_unversioned": [
+    {
+      "cohort_id": "android-v4.18",
+      "platform": "Android",
+      "traffic_share_pct": 34.5,
+      "breaking_endpoints_hit": [
+        "POST /v2/upi/collect",
+        "POST /v2/upi/intent/init"
+      ],
+      "at_risk": true
+    },
+    {
+      "cohort_id": "android-v4.19",
+      "platform": "Android",
+      "traffic_share_pct": 28.0,
+      "breaking_endpoints_hit": [
+        "POST /v2/upi/collect",
+        "POST /v2/upi/intent/init"
+      ],
+      "at_risk": true
+    },
+    {
+      "cohort_id": "ios-v3.11",
+      "platform": "iOS",
+      "traffic_share_pct": 19.5,
+      "breaking_endpoints_hit": [
+        "POST /v2/upi/intent/init"
+      ],
+      "at_risk": true
+    },
+    {
+      "cohort_id": "ios-v3.12",
+      "platform": "iOS",
+      "traffic_share_pct": 11.0,
+      "breaking_endpoints_hit": [],
+      "at_risk": false
+    },
+    {
+      "cohort_id": "partner-npci-v2",
+      "platform": "Backend Webhook",
+      "traffic_share_pct": 7.0,
+      "breaking_endpoints_hit": [],
+      "at_risk": false
+    }
+  ]
+}

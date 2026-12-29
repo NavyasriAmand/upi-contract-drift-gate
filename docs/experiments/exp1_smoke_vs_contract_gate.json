@@ -1,0 +1,19 @@
+{
+  "experiment": "exp1_smoke_vs_contract_gate",
+  "endpoints_checked": 6,
+  "naive_http_200_pass_pct": 100.0,
+  "backward_compatible_endpoints_pct": 66.7,
+  "breaking_endpoints_count": 2,
+  "breaking_changes_count": 5,
+  "warning_changes_count": 1,
+  "traffic_at_risk_pct": 82.0,
+  "impacted_cohorts_count": 3,
+  "finding_counts_by_code": {
+    "FIELD_TYPE_CHANGED": 1,
+    "IDEMPOTENCY_HEADER_DROPPED": 1,
+    "REQUIRED_REQUEST_FIELD_ADDED": 1,
+    "RESPONSE_ENUM_ADDED": 1,
+    "RESPONSE_FIELD_REMOVED": 1,
+    "TIMEOUT_BUDGET_BELOW_FLOOR": 1
+  }
+}
